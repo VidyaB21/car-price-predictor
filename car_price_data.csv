@@ -1,0 +1,16 @@
+Brand,Year,EngineSize,FuelType,Transmission,Price
+Maruti,2018,1.2,Petrol,Manual,450000
+Hyundai,2019,1.2,Petrol,Manual,550000
+Honda,2017,1.5,Petrol,Manual,520000
+Toyota,2020,1.8,Petrol,Automatic,900000
+Ford,2016,1.5,Diesel,Manual,480000
+Hyundai,2018,1.6,Diesel,Manual,600000
+Maruti,2020,1.0,Petrol,Manual,500000
+Honda,2019,1.5,Petrol,Automatic,650000
+Toyota,2018,2.0,Diesel,Automatic,850000
+Ford,2021,2.0,Diesel,Automatic,950000
+Maruti,2017,1.2,Petrol,Manual,420000
+Hyundai,2021,1.5,Petrol,Automatic,780000
+Honda,2016,1.3,Petrol,Manual,400000
+Toyota,2019,2.4,Diesel,Automatic,1100000
+Ford,2018,1.5,Diesel,Manual,520000
